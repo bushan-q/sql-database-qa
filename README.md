@@ -35,6 +35,7 @@ Requires MySQL with enforced CHECK constraints (8.0.16+), InnoDB, and a **fresh 
 | [Seed data](database/seed_data.sql) | Deterministic sample customers, items and orders |
 | [Constraint tests](queries/constraint_testing.sql) | Positive, negative and boundary tests |
 | [Validation queries](queries/data_validation.sql) | JOINs, totals and discrepancy detection |
+| [Supplemental SQL practice](queries/supplemental_sql_practice.sql) | 10 additional review exercises: joins, aggregates, subqueries and validation (adapted, not executed) |
 | [Transaction tests](queries/transaction_testing.sql) | COMMIT, inventory boundary and atomic rollback |
 | [Test cases](test-cases/database-test-cases.md) | 26 documented scenarios |
 | [Test summary](test-reports/test-summary-report.md) | Reported outcomes and gaps |

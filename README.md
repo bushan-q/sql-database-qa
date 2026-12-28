@@ -37,6 +37,7 @@ Requires MySQL with enforced CHECK constraints (8.0.16+), InnoDB, and a **fresh 
 | [Validation queries](queries/data_validation.sql) | JOINs, totals and discrepancy detection |
 | [Supplemental SQL practice](queries/supplemental_sql_practice.sql) | 10 additional review exercises: joins, aggregates, subqueries and validation (adapted, not executed) |
 | [Payment integrity practice](queries/payment_integrity_practice.sql) | 10 read-only checks against an isolated, intentionally defective temporary fixture: orphan records, invalid fields/statuses, payment reconciliation, EXISTS and NOT EXISTS (reconstructed; not executed on MySQL) |
+| [Conditional SQL practice (Dec 28)](queries/conditional_sql_practice_2026-12-28.sql) | Nine exercises: CASE WHEN, conditional aggregation, COALESCE, NULLIF and payment reconciliation (reconstructed from guided practice; 9/9 result sets matched in a SQLite smoke check, not run on MySQL) |
 | [Transaction tests](queries/transaction_testing.sql) | COMMIT, inventory boundary and atomic rollback |
 | [Test cases](test-cases/database-test-cases.md) | 26 documented scenarios |
 | [Test summary](test-reports/test-summary-report.md) | Reported outcomes and gaps |

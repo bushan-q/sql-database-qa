@@ -39,6 +39,7 @@ Requires MySQL with enforced CHECK constraints (8.0.16+), InnoDB, and a **fresh 
 | [Payment integrity practice](queries/payment_integrity_practice.sql) | 10 read-only checks against an isolated, intentionally defective temporary fixture: orphan records, invalid fields/statuses, payment reconciliation, EXISTS and NOT EXISTS (reconstructed; not executed on MySQL) |
 | [Conditional SQL practice (Dec 28)](queries/conditional_sql_practice_2026-12-28.sql) | Nine exercises: CASE WHEN, conditional aggregation, COALESCE, NULLIF and payment reconciliation (reconstructed from guided practice; 9/9 result sets matched in a SQLite smoke check, not run on MySQL) |
 | [UNION and date practice (Dec 29)](queries/union_date_practice_2026-12-29.sql) | 12 guided exercises: UNION, UNION ALL, duplicate detection, aggregation, date calculations and delivery/payment SLA checks (12/12 expected result sets matched in dialect-adapted SQLite smoke check; not run on MySQL) |
+| [CTE and window functions (Dec 31)](queries/cte_window_practice_2026-12-31.sql) | 15 guided exercises: CTEs, payment reconciliation, ranking, duplicate detection, LAG/LEAD and running totals (15/15 expected result sets matched in SQLite smoke check; not run on MySQL) |
 | [Transaction tests](queries/transaction_testing.sql) | COMMIT, inventory boundary and atomic rollback |
 | [Test cases](test-cases/database-test-cases.md) | 26 documented scenarios |
 | [Test summary](test-reports/test-summary-report.md) | Reported outcomes and gaps |
